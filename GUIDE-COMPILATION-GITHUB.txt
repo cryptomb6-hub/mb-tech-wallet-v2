@@ -1,0 +1,31 @@
+COMPILER M.B TECH WALLET V2.0 DEPUIS TON TÉLÉPHONE (SANS ANDROID STUDIO)
+
+La page AndroidIDE de ta capture est ARCHIVÉE depuis le 18 octobre 2024.
+N'essaie pas d'installer AndroidIDE depuis ce dépôt : il n'est plus maintenu.
+
+Cette archive contient maintenant un workflow GitHub Actions pour compiler
+l'APK dans le cloud. Tu as seulement besoin de Chrome et d'un compte GitHub.
+
+1. Télécharge et extrais le ZIP du projet.
+2. Sur github.com, crée un nouveau dépôt (repository) nommé mb-tech-wallet-v2.
+   Tu peux le mettre privé.
+3. Dans ce dépôt, utilise Add file > Upload files.
+4. Téléverse TOUS les fichiers et dossiers extraits, y compris le dossier caché
+   .github et son sous-dossier workflows. Il faut conserver l'arborescence.
+5. Valide avec Commit changes.
+6. Ouvre l'onglet Actions du dépôt.
+7. Choisis "Build M.B TECH Wallet APK" dans la liste des workflows.
+8. Appuie sur Run workflow puis confirme avec le bouton vert.
+9. Attends la fin du travail. Si le résultat est vert, ouvre le run terminé,
+   descends à Artifacts et télécharge MB-TECH-Wallet-v2-debug.
+10. Décompresse l'archive téléchargée : elle contient app-debug.apk.
+
+Si GitHub ne montre pas le workflow, vérifie que le dossier .github/workflows
+a bien été téléversé à la racine du dépôt. Sur téléphone, active si besoin
+"Version pour ordinateur" dans Chrome.
+
+IMPORTANT :
+- APK de debug pour test seulement, pas pour publication Play Store.
+- Paiements réels désactivés ; Orange Money/MTN MoMo non connectés.
+- Ne désinstalle pas l'ancienne application avant d'avoir testé la nouvelle.
+- Une mise à jour directe peut être refusée si la signature diffère.
