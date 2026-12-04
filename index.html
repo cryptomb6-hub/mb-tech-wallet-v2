@@ -1,0 +1,20 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#07110c"><title>M.B TECH Wallet</title>
+<style>
+:root{color-scheme:dark;--bg:#07110c;--panel:#101b14;--green:#28e078;--muted:#9bb3a3}*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(145deg,#07110c,#0c1710);color:#f2fff6;font:16px system-ui,Arial}
+header{padding:24px max(20px,calc((100% - 980px)/2));border-bottom:1px solid #1e3a29}.brand{font-weight:800;letter-spacing:1px;color:var(--green);font-size:22px}
+main{max-width:980px;margin:28px auto;padding:0 18px}.notice{background:#302710;border:1px solid #80652b;color:#ffe6a4;padding:12px 14px;border-radius:12px;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px}.card{background:var(--panel);border:1px solid #1d3928;border-radius:18px;padding:20px}
+small,.muted{color:var(--muted)}.balance{font-size:32px;font-weight:800;margin:8px 0;color:var(--green)}
+button{background:var(--green);color:#031009;border:0;border-radius:10px;padding:12px 16px;font-weight:800;cursor:pointer}
+input{width:100%;padding:12px;background:#08120c;border:1px solid #345440;color:white;border-radius:9px;margin:8px 0 14px}label{display:block;color:#cce5d4;font-size:14px}
+footer{color:var(--muted);font-size:12px;text-align:center;padding:30px}
+</style></head><body><header><div class="brand">M.B TECH WALLET</div><small>Portefeuille numérique · Version 2.0 (test)</small></header>
+<main><h1>Tableau de bord</h1><div class="notice"><b>MODE DÉMONSTRATION :</b> aucun dépôt, retrait, achat ou transfert réel n'est exécuté. Orange Money et MTN MoMo ne sont pas encore connectés.</div>
+<div class="grid"><section class="card"><small>Solde de démonstration</small><div class="balance" id="balance">0 FCFA</div><small>Valeur fictive, locale à cette démonstration</small></section>
+<section class="card"><h2>Services prévus</h2><p>Orange Money</p><p>MTN Mobile Money</p><p>Historique des opérations de test</p></section></div>
+<div class="grid"><section class="card"><h2>Ajouter un montant fictif</h2><label for="amount">Montant en FCFA</label><input id="amount" type="number" min="1" step="1" placeholder="Ex. 5000"><button id="demo">Ajouter au solde démo</button><p id="msg" class="muted" aria-live="polite"></p></section>
+<section class="card"><h2>Historique de démonstration</h2><ul id="history"><li class="muted">Aucune opération</li></ul></section></div></main>
+<footer>© M.B TECH · Démonstration uniquement · Ne pas utiliser pour conserver des fonds réels</footer>
+<script>let balance=0;const history=[];const fmt=n=>new Intl.NumberFormat('fr-FR').format(n)+' FCFA';
+document.getElementById('demo').onclick=()=>{const n=Number(document.getElementById('amount').value),msg=document.getElementById('msg');if(!Number.isSafeInteger(n)||n<1){msg.textContent='Entrez un montant entier supérieur à zéro.';return;}balance+=n;history.unshift('Crédit fictif : '+fmt(n));document.getElementById('balance').textContent=fmt(balance);document.getElementById('history').innerHTML=history.map(x=>'<li>'+x+'</li>').join('');msg.textContent='Opération de démonstration enregistrée sur cette page.';};</script></body></html>
