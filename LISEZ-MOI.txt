@@ -1,0 +1,22 @@
+M.B TECH Wallet — sauvegarde des éléments récupérables
+======================================================
+
+Contenu :
+- index.html : interface Web extraite de l'APK
+- banner.jpg : bannière M.B TECH extraite de l'APK
+- APK-original.apk : copie de l'application fournie
+
+IMPORTANT — données utilisateur
+--------------------------------
+L'application utilise localStorage sur le téléphone. Ces données ne sont
+pas incluses dans l'APK et ne sont pas présentes dans ce paquet.
+Ne désinstallez PAS l'application actuelle et ne videz PAS ses données :
+cela pourrait supprimer le portefeuille et l'historique enregistrés sur
+le téléphone.
+
+Limite de reconstruction
+------------------------
+Cette extraction récupère les fichiers Web intégrés, mais pas le projet
+Android complet, la clé privée de signature, ni les données privées de
+l'application. Une nouvelle APK signée différemment ne pourra pas être
+installée comme mise à jour directe de l'ancienne.

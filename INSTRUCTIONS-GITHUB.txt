@@ -1,0 +1,5 @@
+1. Extraire cette archive.
+2. Dans le dépôt GitHub mb-tech-wallet-v2, téléverser le CONTENU de ce dossier à la racine en conservant les dossiers .github, android, backend et web.
+3. Vérifier que android/ et .github/workflows/android-debug.yml sont directement à la racine du dépôt.
+4. Ouvrir Actions > Build M.B TECH Wallet APK > Run workflow.
+5. Télécharger l'artefact MB-TECH-Wallet-v2-debug si le workflow réussit.
